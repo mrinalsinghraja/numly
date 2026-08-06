@@ -1,71 +1,88 @@
-# Privacy Policy — Numly
+# Privacy Policy — MSRX AI Calculator
 
-**Last updated: March 2026**
+Last updated: 6 August 2026
 
-## Overview
+## The short version
 
-Numly ("the app") is a free iOS calculator app with AI capabilities. We take your privacy seriously. This policy explains what data we collect (spoiler: basically nothing) and how we handle it.
+MSRX AI Calculator has no account, no advertising and no analytics. It does not
+track you and does not build a profile of you.
 
-## Data We Collect
+Keypad calculations, named values and your history are entirely local and never
+leave your device. The only thing that can leave your device is the text of a
+question you type or dictate into the assistant field, and only on some iPhones —
+see below.
 
-**Numly does not collect, store, or share any personal data.**
+## What the app stores on your device
 
-Specifically, we do not collect:
-- Your name, email, or any personal identifiers
-- Your location
-- Your device information
-- Your usage data or analytics
-- Your calculation history (it stays on your device only)
+**Calculation history.** Your calculations, answers and pinned entries are written to
+your device's local storage. They are never uploaded. Clearing them from the History
+screen removes them permanently.
 
-## Microphone & Voice Input
+**Preferences.** Angle mode, keypad mode and similar settings are stored locally.
 
-Numly may request access to your microphone to enable voice input for math calculations. This means:
-- Voice audio is processed **locally on your device** via Apple's Speech Recognition framework
-- Audio is **never recorded or stored** by Numly
-- Audio is **never sent** to Numly's servers (we don't have any)
-- Microphone access is **optional** — the app works fully without it
-- You can revoke microphone access anytime in iOS Settings → Numly
+There is no sign-in and no cloud sync.
 
-## Speech Recognition
+## Questions you ask the assistant
 
-Numly uses Apple's built-in Speech Recognition to convert voice to text. This is subject to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Recognized text may be sent to Groq's API for math processing (see AI Queries below).
+How your question is answered depends on your iPhone.
 
-## AI Queries
+**On iPhones with on-device generative intelligence.** The question is handled by the
+operating system's built-in language model, on the device. It is not sent to us or to
+anyone else. Apple's own terms govern that system component.
 
-When you use the AI chat feature, your typed queries are sent directly to Groq's API (api.groq.com) to generate a response. These queries are:
-- **Not stored** by Numly
-- **Not linked** to your identity
-- Subject to [Groq's Privacy Policy](https://groq.com/privacy-policy/)
+**On other supported iPhones.** The app first tries to answer with a solver built into
+the app, offline — this covers tips, splits, discounts, tax, percentages, interest,
+loan repayments and unit conversions, and those questions never leave the device. If a
+question is outside what that solver understands, the text of the question, and the
+text of up to three previous questions and answers in the same conversation, are sent
+over an encrypted connection to a third-party AI provider (Groq Inc., https://groq.com)
+to be answered.
 
-We recommend not including sensitive personal information in your AI queries.
+When that happens:
 
-## Third Party Services
+- Only the text is sent. No name, no email, no account, no device identifier, no
+  advertising identifier and no location accompany it.
+- The request cannot be tied back to you by us, because we hold no identity for you.
+- The provider's own privacy terms apply to their handling of that text. Please review
+  them at https://groq.com/privacy-policy if this matters to you.
+- We do not receive, log or store your questions on any server of ours. We operate no
+  server.
 
-Numly uses the following third-party services:
-- **Groq API** — AI math processing. Privacy policy: https://groq.com/privacy-policy/
-- **Apple Speech Recognition** — Voice to text. Privacy policy: https://www.apple.com/legal/privacy/
+If you would rather no question ever leaves the device, use the keypad and converter,
+which are always fully local, and phrase assistant questions in the common forms the
+built-in solver handles.
 
-## No Tracking
+## Exchange rates
 
-Numly does not use:
-- Analytics tools (no Firebase, no Mixpanel, no Amplitude)
-- Advertising SDKs
-- Tracking pixels or identifiers
-- Crash reporting tools that collect personal data
+If you open the Currency section of the converter, the app fetches daily reference
+rates from Exchange Rate API (https://www.exchangerate-api.com), falling back to the
+European Central Bank via Frankfurter (https://frankfurter.dev) if the first is
+unreachable.
 
-## Children's Privacy
+Either request carries nothing but a base currency code — no identifier, no account,
+no location, and nothing about what you are converting. The rates are then kept on
+your device and refreshed only when a newer set has been published. The source and
+publication date are shown on screen whenever a converted amount is.
 
-Numly does not knowingly collect data from children under 13. The app contains no age-restricted content.
+## Microphone and speech recognition
 
-## Changes to This Policy
+Dictation is optional and starts only when you tap the microphone button. Audio is
+converted to text by the operating system's speech recogniser and used solely to fill
+the question field. Where your language supports it, the app requests on-device
+recognition so audio does not leave the phone. Audio is never recorded, stored or
+transmitted by the app. You can decline or later revoke microphone and speech access
+in Settings; every other feature continues to work.
 
-If we update this policy, we will update the "Last updated" date above. Continued use of the app means you accept any changes.
+## Children
+
+The app is rated 4+, has no account, and collects no personal data from anyone,
+including children.
+
+## Changes
+
+Any change to this policy will be published with the app update that makes it, and the
+date above will be revised.
 
 ## Contact
 
-Questions about this privacy policy? Open an issue at:
-https://github.com/mrinalsinghraja/numly/issues
-
----
-
-*© 2026 Mrinal Singh Raja. All rights reserved.*
+mrinalsinghraja@gmail.com
