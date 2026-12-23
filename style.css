@@ -3,6 +3,7 @@
    and brand colour only where it is load-bearing. */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
+  color-scheme: light;
   --canvas: #ffffff; --well: #edeff4; --surface: #ffffff; --sunken: #f2f4f8;
   --rule: #d8dde7; --hairline: #e2e6ee;
   --ink: #0a1220; --ink2: #4a5768; --ink3: #8590a0;
@@ -10,13 +11,6 @@
   --brand-deep: linear-gradient(135deg, #0077a6 0%, #5326c9 100%);
   --brand-bright: linear-gradient(90deg, #00b4e6 0%, #6b36f5 100%);
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --canvas: #0a0d13; --well: #04060a; --surface: #141922; --sunken: #0e121a;
-    --rule: #1b2330; --hairline: #242c39;
-    --ink: #f0f4fa; --ink2: #a2aebf; --ink3: #6c7889; --accent: #b49bff;
-  }
 }
 html { scroll-behavior: smooth; }
 body {
